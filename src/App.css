@@ -208,3 +208,126 @@ body {
     opacity: 1;
   }
 }
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+  .container {
+    width: 90%;
+    height: auto;
+    padding: 24px;
+  }
+
+  .search-box input {
+    font-size: 18px;
+  }
+
+  .search-box input::placeholder {
+    font-size: 16px;
+  }
+
+  .search-box button {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .weather-box img {
+    width: 70%;
+  }
+
+  .weather-box .temperature {
+    font-size: 3rem;
+  }
+
+  .weather-box .description {
+    font-size: 18px;
+  }
+
+  .weather-details span {
+    font-size: 18px;
+  }
+
+  .weather-details p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .search-box {
+    gap: 10px;
+  }
+
+  .search-box input {
+    width: 100%;
+    font-size: 16px;
+    padding-left: 28px;
+  }
+
+  .search-box button {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .search-box i {
+    font-size: 22px;
+  }
+
+  .weather-box img {
+    width: 80%;
+  }
+
+  .weather-box .temperature {
+    font-size: 2.5rem;
+    margin-left: 0;
+  }
+
+  .weather-box .temperature span {
+    font-size: 1.2rem;
+  }
+
+  .weather-box .description {
+    font-size: 16px;
+  }
+
+  .weather-details {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .weather-details .humidity,
+  .weather-details .wind {
+    width: 100%;
+    justify-content: flex-start;
+    padding: 0;
+  }
+
+  .weather-details span {
+    font-size: 16px;
+  }
+
+  .weather-details p {
+    font-size: 12px;
+  }
+
+  .not-found img {
+    width: 80%;
+  }
+
+  .not-found p {
+    font-size: 18px;
+  }
+}
